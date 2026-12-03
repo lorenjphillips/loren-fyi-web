@@ -52,7 +52,7 @@ export default function Home() {
                     />
                   </div>
                   <h3 className="text-lg font-semibold text-center group-hover:text-accent-foreground transition-colors">
-                    Research & Writing
+                    Research
                   </h3>
                 </CardContent>
               </Card>
@@ -87,10 +87,10 @@ export default function Home() {
           <p>
             I'm a hardware engineer by training and a software engineer by
             experience. I recently founded{" "}
-            <a href="https://usemarker.ai" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Marker</a>,
-            which gives full observability into AI agents running
-            business-critical workflows and turns that record into datasets for
-            post-training cheaper, more capable domain-specific models.
+            <a href="https://redrouter.org" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">RedRouter</a>,
+            an API for AI models that take on the work other models refuse,
+            like security research and red teaming. I'm also a resident at{" "}
+            <a href="https://www.southparkcommons.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">South Park Commons</a>.
           </p>
           <p>
             I'm most active on{" "}
